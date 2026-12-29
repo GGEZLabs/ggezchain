@@ -39,10 +39,10 @@ off-chain banking/custody process. That workflow is the heart of the chain and l
 | Layer | Choice | Version |
 |---|---|---|
 | Language | Go | 1.25.10+ (repo builds on 1.26.x) |
-| Framework | Cosmos SDK | v0.53.6 |
-| Consensus | CometBFT (BFT PoS) | v0.38.21 |
-| Interoperability | IBC-Go | v10.4.0 |
-| Smart contracts | CosmWasm (`wasmd`) | v0.60.1 |
+| Framework | Cosmos SDK | v0.53.9 |
+| Consensus | CometBFT (BFT PoS) | v0.38.27 |
+| Interoperability | IBC-Go | v10.5.0 |
+| Smart contracts | CosmWasm (`wasmd`) | v0.60.11 (wasmvm v2.3.7) |
 | Wiring | depinject / app_config (`app/app_config.go`) | — |
 | Protobuf | `buf` (+ Docker for `make proto-gen`) | — |
 

@@ -625,7 +625,7 @@ Needs `repo` scope so GoReleaser can push the release assets.
 ### 7.6 Run GoReleaser
 
 ```bash
-sudo -E PATH=$PATH COSMWASM_VERSION=v2.2.4 TM_VERSION=v0.14.1 REPO_OWNER=GGEZLabs REPO_NAME=ggezchain goreleaser release --clean
+sudo -E PATH=$PATH COSMWASM_VERSION=v2.3.7 TM_VERSION=v0.14.1 REPO_OWNER=GGEZLabs REPO_NAME=ggezchain goreleaser release --clean
 ```
 
 - `sudo -E` preserves the current environment (including `GITHUB_TOKEN` and `PATH`) while running as root, which the cross-compile toolchain needs.
